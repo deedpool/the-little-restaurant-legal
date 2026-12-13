@@ -55,8 +55,91 @@
       padding: 14px 16px;
       margin: 18px 0;
     }
-  a {color:var(--cyan)}</style></head>
-<body><main><header><p>Маленькая выдра · Little Otter</p><h1>Политика конфиденциальности</h1></header>
-<section class="card"><p>В версии 1.5.1 прогресс и настройки сохраняются на устройстве. Игра работает без регистрации, не показывает рекламу и не отправляет игровую аналитику разработчику. Если вы напишете в поддержку, разработчик получит адрес вашей почты и сведения, которые вы включите в письмо, чтобы ответить на обращение.</p><p><a href="mailto:viktordee41@icloud.com">viktordee41@icloud.com</a></p></section>
-<section class="card" lang="en"><h2>Privacy policy</h2><p>Version 1.5.1 saves progress and settings on your device. The game requires no account, shows no ads and sends no gameplay analytics to the developer. If you email support, the developer receives your email address and any details you include to respond to your request.</p></section>
-<nav><a href="support.html">Поддержка</a> · <a href="privacy.html">Политика конфиденциальности</a></nav></main></body></html>
+
+    main {max-width:820px;overflow-wrap:anywhere}
+    h1 {font-size:clamp(21px,5vw,36px);color:var(--cyan)}
+    nav,.brand {display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+    nav {justify-content:space-between;margin-bottom:20px}
+    .brand {margin-bottom:20px;font-size:1.15rem;font-weight:700}
+    img {border-radius:16px;image-rendering:pixelated}
+    a {text-underline-offset:4px}
+    .note {color:var(--text);margin-bottom:0}
+    h2 {color:var(--yellow);font-size:1.22rem;margin:0 0 10px}
+    p:last-child {margin:0}
+    #policy-en, #en:target + main #ru {display:none}
+    #en:target + main #policy-en {display:block}
+    @media(max-width:480px){main{padding:20px 12px}header,.card{padding:16px}.brand{gap:10px;font-size:1rem}}
+  </style>
+</head>
+<body>
+<div id="en"></div>
+<main id="ru-top">
+<nav><a href="#ru-top" lang="ru">Русский</a><a href="#en" lang="en">English</a></nav>
+<div class="brand"><img alt="" width="68" height="68" src="data:image/png;base64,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"><span>Маленькая выдра<br><span lang="en">Little Space Otter</span></span></div>
+<article lang="en" id="policy-en">
+<header>
+<h1>Privacy policy</h1>
+<p class="meta">iOS 1.9.11 · <time datetime="2026-12-13">December 13, 2026</time></p>
+<p class="note">You can play Little Space Otter without registering. The developer collects no data through the game. There are no ads, trackers or third-party analytics.</p>
+</header>
+<section class="card">
+<h2>On your device</h2>
+<p>The game stores progress, settings, statistics, inventory, achievements and a randomly generated profile ID on your device so you can resume playing. It does not send your save to the developer.</p>
+<p>To start over, go to Settings → Profile → Reset all progress in the game. This deletes the local save and creates a new profile.</p>
+</section>
+<section class="card">
+<h2>Copies of your progress</h2>
+<p>When you export progress, you choose where to save a text file in the Files app. If you choose iCloud Drive, Apple stores the copy. Importing a file replaces your current progress.</p>
+<p>Resetting the game leaves exported copies intact. Delete them separately in Files. Keep your save file private because it contains profile data.</p>
+</section>
+<section class="card">
+<h2>Game Center achievements</h2>
+<p>When you are signed in to Game Center, the game reports unlocked achievements to Apple. Apple associates them with your gaming profile. Resetting local progress does not remove Game Center achievements.</p>
+<p>You can change your profile visibility or sign out of Game Center in iOS Settings. Read Apple’s <a href="https://www.apple.com/legal/privacy/data/en/game-center/">Game Center &amp; Privacy</a> notice for details.</p>
+</section>
+<section class="card">
+<h2>Support emails</h2>
+<p>If you contact Viktor, the developer receives your email address, message and attachments to reply and resolve your issue. This information is never sold or used for advertising.</p>
+<p>For privacy questions or to request deletion of your correspondence, email <a href="mailto:viktordee41@icloud.com">viktordee41@icloud.com</a>. Children should ask an adult for help and avoid including personal details in messages.</p>
+</section>
+<section class="card">
+<h2>Visiting this website</h2>
+<p>GitHub Pages hosts this page. GitHub logs visitors’ IP addresses for security when they visit the website. Learn more in the <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages documentation</a>.</p>
+</section>
+<nav><a href="support.html">Support</a><a href="#en">Back to top ↑</a></nav>
+</article>
+<article lang="ru" id="ru">
+<header>
+<h1>Политика конфиденциальности</h1>
+<p class="meta">iOS 1.9.11 · <time datetime="2026-12-13">13 декабря 2026 г.</time></p>
+<p class="note">В «Маленькую выдру» можно играть без регистрации. Разработчик не собирает данные через игру. В ней нет рекламы, отслеживания и сторонней аналитики.</p>
+</header>
+<section class="card">
+<h2>Что хранится на устройстве</h2>
+<p>Игра сохраняет прогресс, настройки, статистику, предметы, достижения и случайный идентификатор профиля. Эти данные нужны, чтобы продолжить игру с того же места. Игра не отправляет сохранение разработчику.</p>
+<p>Чтобы начать заново, откройте «Настройки» → «Профиль» → «Сбросить весь прогресс». Игра удалит локальное сохранение и создаст новый профиль.</p>
+</section>
+<section class="card">
+<h2>Копии прогресса</h2>
+<p>При экспорте вы сами выбираете, куда сохранить текстовый файл в приложении «Файлы». Если выбрать iCloud Drive, копию будет хранить Apple. При импорте данные из файла заменят текущий прогресс.</p>
+<p>Сброс игры не удаляет такие копии. Удалите их отдельно в «Файлах». Не публикуйте файл сохранения, он содержит данные профиля.</p>
+</section>
+<section class="card">
+<h2>Достижения в Game Center</h2>
+<p>Если вы вошли в Game Center, игра передаёт Apple сведения об открытых достижениях. Apple связывает их с вашим игровым профилем. Сброс прогресса на устройстве не удаляет достижения из Game Center.</p>
+<p>В настройках iOS можно изменить видимость профиля или выйти из Game Center. Подробнее о данных сервиса читайте в <a href="https://www.apple.com/legal/privacy/data/en/game-center/">политике Apple для Game Center</a>.</p>
+</section>
+<section class="card">
+<h2>Письма в поддержку</h2>
+<p>Если вы напишете разработчику Виктору, он получит ваш адрес, текст письма и вложения. Они нужны для ответа и решения вопроса. Данные не продаются и не используются для рекламы.</p>
+<p>Для вопросов о конфиденциальности или запроса на удаление переписки напишите на <a href="mailto:viktordee41@icloud.com">viktordee41@icloud.com</a>. Детям лучше обратиться за помощью к взрослым и не указывать личные сведения в письме.</p>
+</section>
+<section class="card">
+<h2>Посещение сайта</h2>
+<p>Эта страница размещена на GitHub Pages. Для безопасности GitHub записывает IP-адреса посетителей. Это относится к посещению сайта. Подробнее об этом рассказывает <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">документация GitHub Pages</a>.</p>
+</section>
+<nav><a href="support.html">Поддержка</a><a href="#ru-top">Наверх ↑</a></nav>
+</article>
+</main>
+</body>
+</html>
